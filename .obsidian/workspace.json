@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "26baa76362963e8d",
+    "type": "split",
+    "children": [
+      {
+        "id": "bd3d8ccd0bbf4695",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d7b4a52799725ad7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "计概/计概ppt笔记整理.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "计概ppt笔记整理"
+            }
+          },
+          {
+            "id": "18ccbc93db76460b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "电池配对使用问题.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "电池配对使用问题"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "09f9add5ec4491a9",
+    "type": "split",
+    "children": [
+      {
+        "id": "dba4d598a4cae221",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d61abc39e02ca6e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "0544e4f5b29b2725",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "path:\"OPI-dev/\" ",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "3a8f153236f0bf8d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 222.5
+  },
+  "right": {
+    "id": "8b4a86e93e1a629b",
+    "type": "split",
+    "children": [
+      {
+        "id": "f19f53eb0dc76693",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "025cab855d1d24d1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "电池配对使用问题.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "电池配对使用问题 的反向链接列表"
+            }
+          },
+          {
+            "id": "0ad83f130bca9c45",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "b10427ced9a9533a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "d83124f5052fad75",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "9d61abc39e02ca6e",
+  "lastOpenFiles": [
+    "未命名 3",
+    "未命名 2",
+    "计概/计概ppt笔记整理.md",
+    "电池配对使用问题.md",
+    "未命名.base",
+    "未命名 1.base",
+    "未命名 2.base",
+    "刘泽豫家教/周日家教档案.md",
+    "计概",
+    "OPI-dev/昇腾赛/昇腾硬件开发疑难FAQ.md",
+    "线代的一个小公式.md",
+    "英伟达CUDA.md",
+    "游戏交互设计.md",
+    "11.29例会pre稿.md",
+    "创建链接.md",
+    "内联部方案迁移汇报.md",
+    "OPI-dev/鲲鹏赛/11.28路演ppt大纲.md",
+    "EPS/EPS Final Speech--Young People Should Challenge Traditional Career Expectations.md",
+    "入党/党课第一章第二课时讲稿.md",
+    "AI部署学习.md",
+    "you=sb.md",
+    "小玩意.md",
+    "团建场地调研任务.md",
+    "欢迎.md",
+    "OPI-dev/鲲鹏赛/技术文档.md",
+    "OPI-dev/昇腾赛/调整.md",
+    "OPI-dev/昇腾赛",
+    "OPI-dev/鲲鹏赛",
+    "工育青芽/2025.11.28内部会议.md",
+    "EPS/EPS Final Speech-Simlified_Scripts.md",
+    "EPS/English Public Speaking Week7 HW (Final).md",
+    "EPS/English Public Speaking Week7 HW (Scripts).md",
+    "入党/党课第一章第一课时讲稿.md",
+    "未命名 1",
+    "NAV_RL",
+    "未命名"
+  ]
+}
